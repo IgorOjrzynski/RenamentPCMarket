@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_dashboard"
+        android:icon="@android:drawable/ic_menu_view"
+        android:title="Start"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/action_screens"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        android:title="Ekrany"
+        app:showAsAction="always" />
+</menu>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_dashboard"
+            android:icon="@android:drawable/ic_menu_view"
+            android:title="Start" />
+        <item
+            android:id="@+id/nav_import"
+            android:icon="@android:drawable/ic_menu_upload"
+            android:title="Inwentaryzacja" />
+        <item
+            android:id="@+id/nav_scan"
+            android:icon="@android:drawable/ic_menu_camera"
+            android:title="Liczenie" />
+        <item
+            android:id="@+id/nav_catalog"
+            android:icon="@android:drawable/ic_menu_sort_alphabetically"
+            android:title="Wyniki" />
+        <item
+            android:id="@+id/nav_history"
+            android:icon="@android:drawable/ic_menu_recent_history"
+            android:title="Historia liczeń" />
+        <item
+            android:id="@+id/nav_reports"
+            android:icon="@android:drawable/ic_menu_agenda"
+            android:title="Raporty i eksport" />
+    </group>
+
+</menu>
